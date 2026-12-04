@@ -1,0 +1,14 @@
+public class Calculator {
+
+    public static void main(String[] args) {
+
+        System.out.println("Welcome to Java Calculator!");
+
+        int num1 = 10;
+        int num2 = 5;
+
+        System.out.println("Addition: " + (num1 + num2));
+        System.out.println("Subtraction: " + (num1 - num2));
+
+    }
+}
