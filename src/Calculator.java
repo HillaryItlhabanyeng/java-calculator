@@ -2,7 +2,7 @@ public class Calculator {
 
     public static void main(String[] args) {
 
-        System.out.println("Welcome to Professional Java Calculator!");
+        System.out.println("Welcome to advanced Java Calculator!");
 
         int num1 = 10;
         int num2 = 5;
